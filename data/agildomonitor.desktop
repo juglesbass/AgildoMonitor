@@ -1,0 +1,11 @@
+[Desktop Entry]
+Type=Application
+Name=Agildo Monitor
+GenericName=Monitor de Sistema
+Comment=Monitor de CPU, GPU, memória, disco, rede e processos em C++20/Qt6
+Exec=agildomonitor
+Icon=agildomonitor
+Terminal=false
+Categories=Utility;System;Monitor;
+Keywords=monitor;system;cpu;gpu;ram;nvme;processes;plasma;hyprland;cachyos;
+StartupWMClass=agildomonitor
