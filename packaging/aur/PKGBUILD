@@ -35,7 +35,7 @@ install="${pkgname}.install"
 
 _source_file="${_repo}-${pkgver}.tar.gz"
 source=("${_source_file}::https://github.com/${_githubuser}/${_repo}/archive/refs/tags/v${pkgver}.tar.gz")
-sha256sums=('SKIP')
+sha256sums=('b0aaffef41f8078caa9dbb5b8d9a4972b11e76019c0eed99f15ab1ae4a072032')
 
 build() {
   cd "${srcdir}/${_repo}-${pkgver}"
